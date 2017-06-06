@@ -15,6 +15,7 @@ The following characters are considered as punctuation marks:
 - Name portion: **NAME**
 - Name portion control subfield: **NAME_CONTROL**
 - Title portion: **TITLE**
+- Name and title portions: **NAME_AND_TITLE**
 - Subject division portion: **SUBJECT_DIVISION**
 - Field control subfield: **FIELD_CONTROL**
 ## Control subfields
