@@ -1,7 +1,6 @@
 # Validators
 - [Double commas](Double-commas)
 - [Duplicates (ind1)](Duplicates-ind1)
-- [Empty fields](Empty-fields)
 - [Ending punctuation](Ending-punctuation)
 - [Field exclusion](Field-exclusion)
 - [Field structure](Field-structure)
