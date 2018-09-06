@@ -1,2 +1,1 @@
 # Validators
-[Punctuation](Punctuation)
