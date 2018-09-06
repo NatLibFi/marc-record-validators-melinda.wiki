@@ -1,6 +1,6 @@
 # Validators
 - [Double commas](Double-commas)
-- [Duplicates ind1](Duplicates-ind1)
+- [Duplicates (ind1)](Duplicates-ind1)
 - [Empty fields](Empty-fields)
 - [Ending punctuation](Ending-punctuation)
 - [Field exclusion](Field-exclusion)
@@ -8,8 +8,8 @@
 - [Fields present](Fields-present)
 - [Fixed fields](Fixed-fields)
 - [Identical fields](Identical-fields)
-- [Isbn issn](Isbn-issn)
+- [ISBN/ISSN](Isbn-issn)
 - [Item language](Item-language)
-- [Resolvable ext-references-melinda](Resolvable-ext-references-melinda)
+- [Resolvable external references (Melinda)](Resolvable-ext-references-melinda)
 - [Sort tags](Sort-tags)
 - [Unicode decomposition](Unicode-decomposition)
