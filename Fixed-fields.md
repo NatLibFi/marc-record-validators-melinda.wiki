@@ -1,15 +1,15 @@
 # Description
 Validates fixed fields
 # Configuration
-- **leader** *(Boolean)*: x
-- **tag** *(RegExp)*: x
-- **length** *(Number)*: x
+- **leader** *(Boolean)*: Select leader only
+- **tag** *(RegExp)*: Pattern to select fields.
+- **length** *(Number)*: Maximum field length of the fields
 - **rules** *(Array<Object>)*
-  - **position** *(Array<Number>|Number)*: x
-  - **pattern** *(RegExp)*: x
+  - **position** *(Array<Number>|Number)*: Position(s) to check
+  - **pattern** *(RegExp)*: Characters in the selected positions must match this pattern
   - **dependencies**: *(Array<Object>)*
-    - **position** *(Array<Number>|Number)*: x
-    - **pattern** *(RegExp)*: x
+    - **position** *(Array<Number>|Number)*: Position(s) to check
+    - **pattern** *(RegExp)*: Characters in the selected positions must match this pattern
 # Examples
 ## Configuration
 ```js
