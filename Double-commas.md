@@ -1,1 +1,1 @@
-Handle double commas in 700$e-subfields
+Handle subsequent commas (`,,`) in **700$e**-subfields.
