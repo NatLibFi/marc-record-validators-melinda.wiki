@@ -11,4 +11,5 @@
 - [Item language](Item-language)
 - [Resolvable external references (Melinda)](Resolvable-ext-references-melinda)
 - [Sort tags](Sort-tags)
+- [Subfield exclusion](Subfield-exclusion)
 - [Unicode decomposition](Unicode-decomposition)
