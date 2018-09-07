@@ -33,7 +33,6 @@ An array of object with the following properties:
           "code": "a",
           "value": "Foo Bar"
         }
-        }
       ]
     },
     {
