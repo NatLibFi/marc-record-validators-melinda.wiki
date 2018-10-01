@@ -13,6 +13,8 @@ An array which can have following values as elements:
      - **subfields** (*Array\<Object\>*): An array of objects with the following properties:
        - **code** (*RegExp*): Pattern to match the subfield's code **Mandatory**
        - **value** (*RegExp*): Pattern to match the subfield's value **Mandatory** 
+     - **dependencies** (*Array\<Object\>*): An array of objects with the following properties:
+       - **leader** (*RegExp*): Pattern to match the record's leader
 # Examples
 ## Simple configuration
 ### Configuration
