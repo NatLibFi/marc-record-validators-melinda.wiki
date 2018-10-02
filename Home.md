@@ -2,6 +2,7 @@
 - [Double commas](Double-commas)
 - [Duplicates (ind1)](Duplicates-ind1)
 - [Ending punctuation](Ending-punctuation)
+- [Empty fields](Empty-fields)
 - [Field exclusion](Field-exclusion)
 - [Field structure](Field-structure)
 - [Fields present](Fields-present)
