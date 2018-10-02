@@ -1,4 +1,4 @@
-# Dsecription
+# Description
 This validator removes fields that have no values:
 - Data-fields: `subfields.length === 0`
 - Data-field subfields:  `$.fields[*].subfields[?(value.length === 0)]`
