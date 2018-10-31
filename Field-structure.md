@@ -1,7 +1,9 @@
 # Description
 Check whether the configured fields have valid structure.
 
-The configured fields don't have to present in the record but if they are they must conform to the configured structures. Exception to this rule is when the dependencies match: The configured fields must be found.
+The configured fields don't have to present in the record but if they are they must conform to the configured structures. Exception to this rule is when the dependencies match: The configured fields must be found and match the constraints.
+
+For validating only the presence of fields see [Fields present](Fields-present).
 
 ## Configuration
 Configuration is passed in as an array which has field-specific objects as elements. The objects have the following properties:
