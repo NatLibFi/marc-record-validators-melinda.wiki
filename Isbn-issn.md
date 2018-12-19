@@ -1,5 +1,7 @@
 # Description
 Handles ISBN and ISSN values. Invalid values are fixed by moving them to z- and y-subfields (ISBN and ISSN respectively)
+# Configuration
+- **hyphenateISBN**: Add hyphens to ISBN. Defaults to *false*.
 # Examples
 ## Valid record
 ```js
