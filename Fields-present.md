@@ -135,3 +135,57 @@ An array of field tag patterns
   ]
 }
 ```
+### Example 3
+**Config**
+```js
+[/^(020|022|024)$/]
+```
+**Valid record**
+```js
+{
+  "fields": [
+    {
+      "tag": "001",
+      "value": "123456"
+    },
+    {
+      "tag": "020",
+      "subfields": [
+        {
+          "code": "a",
+          "value": "978-3-16-148410-0"
+        }
+      ]
+    },
+    {
+      "tag": "550",
+      "subfields": [
+        {
+          "code": "a",
+          "value": "bar"
+        }
+      ]
+    }
+  ]
+}
+```
+**Invalid record**
+```js
+{
+  "fields": [
+    {
+      "tag": "001",
+      "value": "123456"
+    },
+    {
+      "tag": "550",
+      "subfields": [
+        {
+          "code": "a",
+          "value": "bar"
+        }
+      ]
+    }
+  ]
+}
+```
