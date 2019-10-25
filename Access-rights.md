@@ -1,2 +1,2 @@
 # Description
-Check whether access rights field (**506**) exists. When invalid record is fixed, fields **506** and **540** are added, and **856** field is appended with subfields **$z** and *$5* if it exists.
+Check whether access rights field (**506**) exists. When invalid record is fixed, fields **506** and **540** are added, and if **856** field exists, it is appended with subfields **$z** and **$5**.
