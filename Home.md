@@ -14,3 +14,5 @@
 - [Sort tags](Sort-tags)
 - [Subfield exclusion](Subfield-exclusion)
 - [Unicode decomposition](Unicode-decomposition)
+- [URN](urn)
+- [Access rights](access-rights)
