@@ -1,7 +1,8 @@
 # Description
-Handles ISBN and ISSN values. Invalid values are fixed by moving them to z- and y-subfields (ISBN and ISSN respectively)
+Handles ISBN and ISSN values. As default whole record is marked as failed.
 # Configuration
 - **hyphenateISBN**: Add hyphens to ISBN. Defaults to *false*.
+- **handleInvalid**: Invalid values are fixed by moving them to z- and y-subfields (ISBN and ISSN respectively). Defaults to *false*.
 # Examples
 ## Valid record
 ```js
@@ -39,6 +40,26 @@ Handles ISBN and ISSN values. Invalid values are fixed by moving them to z- and 
       ind1: ' ',
       ind2: ' ',
       subfields: [{code: 'a', value: 'bar'}]
+    }
+  ]
+}
+```
+## Fixed record
+```js
+{
+  leader: 'foo',
+  fields: [
+    {
+      tag: '020',
+      ind1: ' ',
+      ind2: ' ',
+      subfields: [{code: 'z', value: '000-000-0000-00-0'}]
+    },
+    {
+      tag: '022',
+      ind1: ' ',
+      ind2: ' ',
+      subfields: [{code: 'y', value: '0000-0000'}]
     }
   ]
 }
