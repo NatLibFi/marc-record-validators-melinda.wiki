@@ -1,5 +1,6 @@
 # Description
 Handles ISBN and ISSN values. As default whole record is marked as failed.
+
 # Configuration
 - **hyphenateISBN**: Add hyphens to ISBN. Defaults to *false*.
 - **handleInvalid**: Invalid values are fixed by moving them to z- and y-subfields (ISBN and ISSN respectively). Defaults to *false*.
