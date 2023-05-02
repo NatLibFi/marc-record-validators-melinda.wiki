@@ -11,6 +11,7 @@
 - [Identical fields](Identical-fields)
 - [ISBN/ISSN](Isbn-issn)
 - [Item language](Item-language)
+- [Normalize identifiers](Normalize-identifiers)
 - [Normalize UTF-8 diacritics](Normalize-UTF8-diacritics)
 - [Punctuation](punctuation)
 - [Punctuation 2](punctuation2)
