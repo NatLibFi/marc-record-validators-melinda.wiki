@@ -12,7 +12,7 @@
 - [ISBN/ISSN](Isbn-issn)
 - [Item language](Item-language)
 - [Punctuation](punctuation)
-- [Remove duplicate datafields](Remove duplicate data fields) (2023-04-XX)
+- [Remove duplicate datafields](Remove-duplicate-data-fields) (2023-04-XX)
 - [Remove inferior datafield](removeInferiorDatafields) (2023-04-XX)
 - [Resolvable external references (Melinda)](Resolvable-ext-references-melinda)
 - [Resolve orphaned subfield 6s](Resolve-orphaned-subfield-6s) (2023-04-XX)
