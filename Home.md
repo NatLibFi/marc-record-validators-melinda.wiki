@@ -11,6 +11,7 @@
 - [Identical fields](Identical-fields)
 - [ISBN/ISSN](Isbn-issn)
 - [Item language](Item-language)
+- [Merge 500 Lisäpainokset](Merge500lisapainokset)
 - [Multiple Subfield 0s](Multiple-subfield-0s)
 - [Non-breaking space](Non-breaking-space)
 - [Normalize identifiers](Normalize-identifiers)
