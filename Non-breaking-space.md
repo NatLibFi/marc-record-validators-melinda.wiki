@@ -1,0 +1,1 @@
+Validator/fixer for handling of non-breaking space character (either remove or delete)
