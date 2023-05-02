@@ -12,6 +12,7 @@
 - [ISBN/ISSN](Isbn-issn)
 - [Item language](Item-language)
 - [Punctuation](punctuation)
+- [Reindex Subfield 6 Occurrence Numbers](reindex-subfield-6-occurrence-numbers) (2023-03-XX)
 - [Remove duplicate datafields](Remove-duplicate-data-fields) (2023-04-XX)
 - [Remove inferior datafield](removeInferiorDatafields) (2023-04-XX)
 - [Resolvable external references (Melinda)](Resolvable-ext-references-melinda)
