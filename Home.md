@@ -13,10 +13,11 @@
 - [Item language](Item-language)
 - [Punctuation](punctuation)
 - [Resolvable external references (Melinda)](Resolvable-ext-references-melinda)
+- [Sanitizy vocabulary source codes](sanitize-vocabulary-source-codes) (2023-04-2X)
 - [Sort tags](Sort-tags)
 - [Subfield exclusion](Subfield-exclusion)
-- [Update field 540](update-field-540) 2023-04-2X
 - [Unicode decomposition](Unicode-decomposition)
+- [Update field 540](update-field-540) (2023-04-2X)
 - [URN](urn)
 
 
