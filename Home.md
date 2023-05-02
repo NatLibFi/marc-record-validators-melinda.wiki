@@ -12,6 +12,7 @@
 - [ISBN/ISSN](Isbn-issn)
 - [Item language](Item-language)
 - [Punctuation](punctuation)
+- [Remove inferior datafield](removeInferiorDatafields) (2023-04-XX)
 - [Resolvable external references (Melinda)](Resolvable-ext-references-melinda)
 - [Resolve orphaned subfield 6s](Resolve-orphaned-subfield-6s) (2023-04-XX)
 - [Sanitizy vocabulary source codes](sanitize-vocabulary-source-codes) (2023-04-2X)
