@@ -9,6 +9,7 @@
 - [Fields present](Fields-present)
 - [Fixed fields](Fixed-fields)
 - [Identical fields](Identical-fields)
+- [Indicator fixes](Indicator-fixes)
 - [ISBN/ISSN](Isbn-issn)
 - [Item language](Item-language)
 - [Merge 500 Lisäpainokset](Merge500lisapainokset)
