@@ -11,6 +11,7 @@
 - [Identical fields](Identical-fields)
 - [ISBN/ISSN](Isbn-issn)
 - [Item language](Item-language)
+- [Normalize UTF-8 diacritics](Normalize-UTF8-diacritics)
 - [Punctuation](punctuation)
 - [Punctuation 2](punctuation2)
 - [Reindex Subfield 6 Occurrence Numbers](reindex-subfield-6-occurrence-numbers) (2023-03-XX)
