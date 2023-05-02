@@ -13,7 +13,7 @@
 - [Item language](Item-language)
 - [Punctuation](punctuation)
 - [Resolvable external references (Melinda)](Resolvable-ext-references-melinda)
-- [Resolve orphaned subfield 6s](resolveOrphanedSubfield6s) (2023-04-XX)
+- [Resolve orphaned subfield 6s](Resolve-orphaned-subfield-6s) (2023-04-XX)
 - [Sanitizy vocabulary source codes](sanitize-vocabulary-source-codes) (2023-04-2X)
 - [Sort tags](Sort-tags)
 - [Subfield exclusion](Subfield-exclusion)
