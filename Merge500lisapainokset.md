@@ -1,0 +1,1 @@
+Validator/fixer: try and remove various near-identical field 500 Lisäpainokset fields
