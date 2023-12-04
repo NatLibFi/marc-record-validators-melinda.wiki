@@ -26,6 +26,7 @@
 - [Resolve orphaned subfield 6s](Resolve-orphaned-subfield-6s) (2023-04-XX)
 - [Sanitizy vocabulary source codes](sanitize-vocabulary-source-codes) (2023-04-2X)
 - [Sort tags](Sort-tags)
+- [Strip punctutation](stripPunctuation)
 - [Subfield exclusion](Subfield-exclusion)
 - [Unicode decomposition](Unicode-decomposition)
 - [Update field 540](update-field-540) (2023-04-2X)
