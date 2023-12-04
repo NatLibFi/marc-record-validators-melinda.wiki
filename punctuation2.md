@@ -11,3 +11,8 @@ Usage example: https://github.com/NatLibFi/melinda-marc-record-merge-reducers-js
 
 `fieldFixPunctuation(field);`
 
+NB! Ending punctuation is typically done using [ending-punctuation](https://github.com/NatLibFi/marc-record-validators-melinda/wiki/ending-punctuation) even though we could do ending punctuation here as well.
+
+Features:
+* Add punctuation, strip valid punctuation, strip invalid punctuation (educated guesses)
+* Aontrol subfields are skipped. If we have $d $0 $e, $d is punctueated using $d-$e-punctuation rules.
