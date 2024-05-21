@@ -8,7 +8,7 @@
 - [Duplicates (ind1)](Duplicates-ind1)
 - [Ending punctuation](Ending-punctuation)
 - [Empty fields](Empty-fields)
-- [Field 008/18-34: justify and sort character groups](field-008-34-character-groups.js)
+- [Field 008/18-34: justify and sort character groups](field-008-34-character-groups)
 - [Field exclusion](Field-exclusion)
 - [Field structure](Field-structure)
 - [Fields present](Fields-present)
