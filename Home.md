@@ -1,6 +1,9 @@
 # Validators
 - [Access rights](access-rights)
 - [Add missing field 041](addMissingField041)
+- [Add missing field 336](addMissingField336)
+- [Add missing field 337](addMissingField337)
+- [Add missing field 338](addMissingField338)
 - [Double commas](Double-commas)
 - [Duplicates (ind1)](Duplicates-ind1)
 - [Ending punctuation](Ending-punctuation)
