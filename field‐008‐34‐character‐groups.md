@@ -1,1 +1,0 @@
-Sort and justify characters groups within 008/18-34 range. All types of material are supported.
