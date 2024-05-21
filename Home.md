@@ -31,7 +31,7 @@
 - [Resolve orphaned subfield 6s](Resolve-orphaned-subfield-6s) (2023-04-XX)
 - [Sanitizy vocabulary source codes](sanitize-vocabulary-source-codes) (2023-04-2X)
 - [Sort fields](sortFields)
-- [Sort tags](Sort-tags) (Old. I'd use [sort fields](sortFields) instead.)
+- [Sort tags](Sort-tags) (Old. Kept for compability reasons. I'd use [sort fields](sortFields) instead.)
 - [Strip punctutation](stripPunctuation)
 - [Subfield exclusion](Subfield-exclusion)
 - [Unicode decomposition](Unicode-decomposition)
