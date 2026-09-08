@@ -15,4 +15,4 @@ NB! Ending punctuation is typically done using [ending-punctuation](https://gith
 
 Features:
 * Add punctuation, strip valid punctuation, strip invalid punctuation (educated guesses)
-* Aontrol subfields are skipped. If we have $d $0 $e, $d is punctueated using $d-$e-punctuation rules.
+* Control subfields are skipped. If we have $d $0 $e, $d is punctueated using $d-$e-punctuation rules.
